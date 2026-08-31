@@ -1,5 +1,5 @@
 ## Hi 👋
- 📧 Mail    - [hi@idinr.com](hi@idinr.com)   
+ 📧 Mail    - [hi@883884.xyz](hi@883884.xyz) 
 
 
 
